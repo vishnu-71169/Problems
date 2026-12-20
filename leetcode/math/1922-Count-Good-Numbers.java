@@ -1,4 +1,5 @@
 class Solution {
+    //modular arithmetic
     // 1 <= n <= 10^15
     //pow function
     public long pow(long  x, long n){
