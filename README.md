@@ -13,8 +13,6 @@
 <!-- cf-sync -->
 # Competitive Programming Solutions
 
-Synced automatically by SolveBase.
-
 **Total solved: 4**
 
 ## Codeforces
