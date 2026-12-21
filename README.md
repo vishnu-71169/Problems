@@ -2,12 +2,13 @@
 
 Every accepted solution from LeetCode and GeeksforGeeks, committed automatically by [SyncLeetX](https://chromewebstore.google.com/detail/syncleetx/dcnjkjgbpogajgdcbafclhmgeobkjlan).
 
-<img src="assets/syncleetx-card.svg" alt="Devata_Vishnu_Vardhan_Gupta DSA progress: 1-day streak, 185 LeetCode and 60 GeeksforGeeks problems solved" width="100%">
+<img src="assets/syncleetx-card.svg" alt="Devata_Vishnu_Vardhan_Gupta DSA progress: 1-day streak, 185 LeetCode and 61 GeeksforGeeks problems solved" width="100%">
 
 ## Recently solved
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🔵 | [Message Spreading](GeeksForGeeks/Basic/Message%20Spreading) <sub>GFG</sub> | Basic | Java | Dec 21 |
 | 🟡 | [Triplet Sum in Array](GeeksForGeeks/Medium/Triplet%20Sum%20in%20Array) <sub>GFG</sub> | Medium | Java | Dec 21 |
 | 🔵 | [Max Product Pair](GeeksForGeeks/Basic/Max%20Product%20Pair) <sub>GFG</sub> | Basic | Java | Dec 21 |
 | 🔵 | [Good or Bad String](GeeksForGeeks/Basic/Good%20or%20Bad%20String) <sub>GFG</sub> | Basic | Java | Dec 21 |
