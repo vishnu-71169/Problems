@@ -6,21 +6,9 @@
 
 class Solution {
     public int fillCups(int[] amount) {
-        int time = 0;
-        while(amount[0] > 0 && amount[1] > 0 && amount[2] > 0){
-            Arrays.sort(amount);
-            amount[1]--;
-            amount[2]--;
-            time++;
-        }
-        Arrays.sort(amount);
-        while(amount[2] > 0 && amount[1] > 0){
-            amount[2]--;
-            amount[1]--;
-            time++;
-        }
-        Arrays.sort(amount);
-        return time + amount[2];
+        int max = Math.max(amount[0], Math.max(amount[1], amount[2]));
+        int sum = amount[0] + amount[1] + amount[2];
+        return (sum - max < max)? max:(sum / 2) + (sum % 2);
     }
 }
 
