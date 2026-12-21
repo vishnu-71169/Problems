@@ -8,6 +8,7 @@ Every accepted solution from LeetCode and GeeksforGeeks, committed automatically
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🟡 | [Triplet Sum in Array](GeeksForGeeks/Medium/Triplet%20Sum%20in%20Array) <sub>GFG</sub> | Medium | Java | Dec 21 |
 | 🔵 | [Max Product Pair](GeeksForGeeks/Basic/Max%20Product%20Pair) <sub>GFG</sub> | Basic | Java | Dec 21 |
 | 🔵 | [Good or Bad String](GeeksForGeeks/Basic/Good%20or%20Bad%20String) <sub>GFG</sub> | Basic | Java | Dec 21 |
 | 🟡 | [Pow(x, n)](LeetCode/Medium/0050-Pow(x%2C%20n)) | Medium | Java | Dec 21 |
