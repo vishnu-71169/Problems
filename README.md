@@ -1,21 +1,6 @@
-<!-- COMMITDSA_START -->
-# DSA Progress
-
-Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
-
-## Statistics
-
-| Platform | Total Solved | Easy | Medium | Hard | Rank / Score |
-| --- | --- | --- | --- | --- | --- |
-| [LeetCode](https://leetcode.com/u/Devata_Vishnu_Vardhan_Gupta/) | 185 | 113 | 71 | 1 | #987,769 |
-<!-- COMMITDSA_END -->
-
----
 
 <!-- cf-sync -->
 # Competitive Programming Solutions
-
-Synced automatically by SolveBase.
 
 **Total solved: 7**
 
