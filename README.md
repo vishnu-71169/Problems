@@ -2,12 +2,13 @@
 
 Every accepted solution from LeetCode and GeeksforGeeks, committed automatically by [SyncLeetX](https://chromewebstore.google.com/detail/syncleetx/dcnjkjgbpogajgdcbafclhmgeobkjlan).
 
-<img src="assets/syncleetx-card.svg" alt="Devata_Vishnu_Vardhan_Gupta DSA progress: 1-day streak, 185 LeetCode and 63 GeeksforGeeks problems solved" width="100%">
+<img src="assets/syncleetx-card.svg" alt="Devata_Vishnu_Vardhan_Gupta DSA progress: 1-day streak, 187 LeetCode and 64 GeeksforGeeks problems solved" width="100%">
 
 ## Recently solved
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🟢 | [Stock Buy and Sell – Max one Transaction Allowed](GeeksForGeeks/Easy/Stock%20Buy%20and%20Sell%20%E2%80%93%20Max%20one%20Transaction%20Allowed) <sub>GFG</sub> | Easy | Java | Dec 27 |
 | 🔵 | [Last Coin in Game of Alternates](GeeksForGeeks/Basic/Last%20Coin%20in%20Game%20of%20Alternates) <sub>GFG</sub> | Basic | Java | Dec 23 |
 | 🔵 | [Spider Steps](GeeksForGeeks/Basic/Spider%20Steps) <sub>GFG</sub> | Basic | Java | Dec 21 |
 | 🔵 | [Message Spreading](GeeksForGeeks/Basic/Message%20Spreading) <sub>GFG</sub> | Basic | Java | Dec 21 |
@@ -27,7 +28,7 @@ Every accepted solution from LeetCode and GeeksforGeeks, committed automatically
 
 ## Strongest topics
 
-`Array 82` `String 40` `Two pointers 30` `Hash table 20` `Greedy 20` `Stack 14`
+`Array 82` `String 41` `Two pointers 30` `Hash table 21` `Greedy 21` `Stack 14`
 
 ## Browse
 
