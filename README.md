@@ -2,12 +2,13 @@
 
 Every accepted solution from LeetCode and GeeksforGeeks, committed automatically by [SyncLeetX](https://chromewebstore.google.com/detail/syncleetx/dcnjkjgbpogajgdcbafclhmgeobkjlan).
 
-<img src="assets/syncleetx-card.svg" alt="Devata_Vishnu_Vardhan_Gupta DSA progress: 2-day streak, 187 LeetCode and 68 GeeksforGeeks problems solved" width="100%">
+<img src="assets/syncleetx-card.svg" alt="Devata_Vishnu_Vardhan_Gupta DSA progress: 2-day streak, 187 LeetCode and 69 GeeksforGeeks problems solved" width="100%">
 
 ## Recently solved
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🟢 | [Minimize Sum of Product](GeeksForGeeks/Easy/Minimize%20Sum%20of%20Product) <sub>GFG</sub> | Easy | Java | Dec 28 |
 | 🟢 | [Check for Subsequence](GeeksForGeeks/Easy/Check%20for%20Subsequence) <sub>GFG</sub> | Easy | Java | Dec 28 |
 | 🟢 | [Shop in Candy Store](GeeksForGeeks/Easy/Shop%20in%20Candy%20Store) <sub>GFG</sub> | Easy | Java | Dec 27 |
 | 🟢 | [Minimum Coins of 1, 2, 5 and 10](GeeksForGeeks/Easy/Minimum%20Coins%20of%201%2C%202%2C%205%20and%2010) <sub>GFG</sub> | Easy | Java | Dec 27 |
@@ -17,7 +18,6 @@ Every accepted solution from LeetCode and GeeksforGeeks, committed automatically
 | 🔵 | [Spider Steps](GeeksForGeeks/Basic/Spider%20Steps) <sub>GFG</sub> | Basic | Java | Dec 21 |
 | 🔵 | [Message Spreading](GeeksForGeeks/Basic/Message%20Spreading) <sub>GFG</sub> | Basic | Java | Dec 21 |
 | 🟡 | [Triplet Sum in Array](GeeksForGeeks/Medium/Triplet%20Sum%20in%20Array) <sub>GFG</sub> | Medium | Java | Dec 21 |
-| 🔵 | [Max Product Pair](GeeksForGeeks/Basic/Max%20Product%20Pair) <sub>GFG</sub> | Basic | Java | Dec 21 |
 
 ## Sheets
 
