@@ -2,12 +2,13 @@
 
 Every accepted solution from LeetCode and GeeksforGeeks, committed automatically by [SyncLeetX](https://chromewebstore.google.com/detail/syncleetx/dcnjkjgbpogajgdcbafclhmgeobkjlan).
 
-<img src="assets/syncleetx-card.svg" alt="Devata_Vishnu_Vardhan_Gupta DSA progress: 2-day streak, 187 LeetCode and 70 GeeksforGeeks problems solved" width="100%">
+<img src="assets/syncleetx-card.svg" alt="Devata_Vishnu_Vardhan_Gupta DSA progress: 1-day streak, 188 LeetCode and 70 GeeksforGeeks problems solved" width="100%">
 
 ## Recently solved
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🟢 | [Kth Distinct String in an Array](LeetCode/Easy/2053-Kth%20Distinct%20String%20in%20an%20Array) | Easy | Java | Dec 30 |
 | 🟢 | [Maximum Count with Sum Limited to K](GeeksForGeeks/Easy/Maximum%20Count%20with%20Sum%20Limited%20to%20K) <sub>GFG</sub> | Easy | Java | Dec 28 |
 | 🟢 | [Minimize Sum of Product](GeeksForGeeks/Easy/Minimize%20Sum%20of%20Product) <sub>GFG</sub> | Easy | Java | Dec 28 |
 | 🟢 | [Check for Subsequence](GeeksForGeeks/Easy/Check%20for%20Subsequence) <sub>GFG</sub> | Easy | Java | Dec 28 |
@@ -17,7 +18,6 @@ Every accepted solution from LeetCode and GeeksforGeeks, committed automatically
 | 🟢 | [Stock Buy and Sell – Max one Transaction Allowed](GeeksForGeeks/Easy/Stock%20Buy%20and%20Sell%20%E2%80%93%20Max%20one%20Transaction%20Allowed) <sub>GFG</sub> | Easy | Java | Dec 27 |
 | 🔵 | [Last Coin in Game of Alternates](GeeksForGeeks/Basic/Last%20Coin%20in%20Game%20of%20Alternates) <sub>GFG</sub> | Basic | Java | Dec 23 |
 | 🔵 | [Spider Steps](GeeksForGeeks/Basic/Spider%20Steps) <sub>GFG</sub> | Basic | Java | Dec 21 |
-| 🔵 | [Message Spreading](GeeksForGeeks/Basic/Message%20Spreading) <sub>GFG</sub> | Basic | Java | Dec 21 |
 
 ## Sheets
 
