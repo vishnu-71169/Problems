@@ -63,7 +63,7 @@ java
 | Metric | Value |
 |--------|-------|
 | Runtime | 8 ms *(beats 8%)* |
-| Memory  | 43.2 MB *(beats 46%)* |
+| Memory  | 42.9 MB *(beats 64%)* |
 
 ---
 

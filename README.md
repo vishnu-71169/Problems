@@ -30,7 +30,7 @@ Every accepted solution from LeetCode and GeeksforGeeks, committed automatically
 
 ## Strongest topics
 
-`Array 83` `String 42` `Two pointers 30` `Hash table 22` `Greedy 21` `Stack 14`
+`Array 83` `String 43` `Two pointers 30` `Hash table 23` `Greedy 21` `Stack 14`
 
 ## Browse
 
