@@ -2,12 +2,13 @@
 
 Every accepted solution from LeetCode and GeeksforGeeks, committed automatically by [SyncLeetX](https://chromewebstore.google.com/detail/syncleetx/dcnjkjgbpogajgdcbafclhmgeobkjlan).
 
-<img src="assets/syncleetx-card.svg" alt="Devata_Vishnu_Vardhan_Gupta DSA progress: 3-day streak, 192 LeetCode and 71 GeeksforGeeks problems solved" width="100%">
+<img src="assets/syncleetx-card.svg" alt="Devata_Vishnu_Vardhan_Gupta DSA progress: 3-day streak, 193 LeetCode and 71 GeeksforGeeks problems solved" width="100%">
 
 ## Recently solved
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🟢 | [Maximum Number of Words Found in Sentences](LeetCode/Easy/2114-Maximum%20Number%20of%20Words%20Found%20in%20Sentences) | Easy | Java | Jan 1 |
 | 🟢 | [Split Strings by Separator](LeetCode/Easy/2788-Split%20Strings%20by%20Separator) | Easy | Java | Jan 1 |
 | 🟢 | [Find Closest Person](LeetCode/Easy/3516-Find%20Closest%20Person) | Easy | Java | Jan 1 |
 | 🔵 | [Factorial](GeeksForGeeks/Basic/Factorial) <sub>GFG</sub> | Basic | Java | Dec 31 |
@@ -17,7 +18,6 @@ Every accepted solution from LeetCode and GeeksforGeeks, committed automatically
 | 🟢 | [Maximum Count with Sum Limited to K](GeeksForGeeks/Easy/Maximum%20Count%20with%20Sum%20Limited%20to%20K) <sub>GFG</sub> | Easy | Java | Dec 28 |
 | 🟢 | [Minimize Sum of Product](GeeksForGeeks/Easy/Minimize%20Sum%20of%20Product) <sub>GFG</sub> | Easy | Java | Dec 28 |
 | 🟢 | [Check for Subsequence](GeeksForGeeks/Easy/Check%20for%20Subsequence) <sub>GFG</sub> | Easy | Java | Dec 28 |
-| 🟢 | [Shop in Candy Store](GeeksForGeeks/Easy/Shop%20in%20Candy%20Store) <sub>GFG</sub> | Easy | Java | Dec 27 |
 
 ## Sheets
 
