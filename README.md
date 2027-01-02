@@ -2,12 +2,13 @@
 
 Every accepted solution from LeetCode and GeeksforGeeks, committed automatically by [SyncLeetX](https://chromewebstore.google.com/detail/syncleetx/dcnjkjgbpogajgdcbafclhmgeobkjlan).
 
-<img src="assets/syncleetx-card.svg" alt="Devata_Vishnu_Vardhan_Gupta DSA progress: 4-day streak, 195 LeetCode and 71 GeeksforGeeks problems solved" width="100%">
+<img src="assets/syncleetx-card.svg" alt="Devata_Vishnu_Vardhan_Gupta DSA progress: 4-day streak, 196 LeetCode and 71 GeeksforGeeks problems solved" width="100%">
 
 ## Recently solved
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🟢 | [Second Largest Digit in a String](LeetCode/Easy/1796-Second%20Largest%20Digit%20in%20a%20String) | Easy | Java | Jan 2 |
 | 🟢 | [First Bad Version](LeetCode/Easy/0278-First%20Bad%20Version) | Easy | Java | Jan 2 |
 | 🟢 | [Largest Substring Between Two Equal Characters](LeetCode/Easy/1624-Largest%20Substring%20Between%20Two%20Equal%20Characters) | Easy | Java | Jan 2 |
 | 🟢 | [Maximum Number of Words Found in Sentences](LeetCode/Easy/2114-Maximum%20Number%20of%20Words%20Found%20in%20Sentences) | Easy | Java | Jan 1 |
@@ -17,7 +18,6 @@ Every accepted solution from LeetCode and GeeksforGeeks, committed automatically
 | 🟢 | [Maximum Number of Words You Can Type](LeetCode/Easy/1935-Maximum%20Number%20of%20Words%20You%20Can%20Type) | Easy | Java | Dec 31 |
 | 🟢 | [Find Center of Star Graph](LeetCode/Easy/1791-Find%20Center%20of%20Star%20Graph) | Easy | Java | Dec 31 |
 | 🟢 | [Kth Distinct String in an Array](LeetCode/Easy/2053-Kth%20Distinct%20String%20in%20an%20Array) | Easy | Java | Dec 30 |
-| 🟢 | [Maximum Count with Sum Limited to K](GeeksForGeeks/Easy/Maximum%20Count%20with%20Sum%20Limited%20to%20K) <sub>GFG</sub> | Easy | Java | Dec 28 |
 
 ## Sheets
 
